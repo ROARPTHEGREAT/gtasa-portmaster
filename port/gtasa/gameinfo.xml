@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Grand Theft Auto San Andreas.sh</path>
+    <name>Grand Theft Auto: San Andreas</name>
+    <desc>Android wrapper port. Needs your own copy of the game.</desc>
+    <releasedate>20041026T000000</releasedate>
+    <developer>Rockstar North</developer>
+    <publisher>Rockstar Games</publisher>
+    <genre>Action</genre>
+  </game>
+</gameList>

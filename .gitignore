@@ -1,0 +1,19 @@
+# never commit game files, Unity files, saves or logs
+*.apk
+*.xapk
+*.obb
+*.port
+*.dat
+*.dll
+*.exe
+*.zip
+__pycache__/
+log.txt
+log.prev.txt
+patchlog.txt
+.setup_done
+saves/
+savedata/
+port/gtasa/data/
+port/gtasa/cache/
+port/gtasa/gtasa

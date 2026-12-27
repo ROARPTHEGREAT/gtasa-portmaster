@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "name": "gtasa.zip",
+  "items": [
+    "Grand Theft Auto San Andreas.sh",
+    "gtasa/"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Grand Theft Auto: San Andreas",
+    "porter": [
+      "r36swiki.com",
+      "ROARPTHEGREAT"
+    ],
+    "desc": "Android wrapper port for aarch64 handhelds. Needs your own copy of the game.",
+    "inst": "Copy the gtasa program from r36swiki.com, your GTA SA v2.10 arm64 APK and the main/patch OBB files to ports/gtasa.",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": true,
+    "runtime": null,
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ]
+  }
+}

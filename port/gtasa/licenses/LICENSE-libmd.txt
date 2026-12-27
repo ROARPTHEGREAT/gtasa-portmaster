@@ -1,0 +1,1 @@
+libmd: license file not in the source port; see https://git.hadrons.org/cgit/libmd.git

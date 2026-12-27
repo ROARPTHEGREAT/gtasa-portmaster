@@ -1,0 +1,3 @@
+The `gtasa` program is not included. It is from https://r36swiki.com/wiki-gtasa.html.
+libbsd and libmd (libs.ROCKNIX) come from the PortMaster OpenMW port; see LICENSE-libbsd.txt and LICENSE-libmd.txt.
+Grand Theft Auto: San Andreas is property of Rockstar Games; no game data is included.
